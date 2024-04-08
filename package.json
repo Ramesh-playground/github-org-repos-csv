@@ -14,7 +14,7 @@
   "author": "Ramesh Kumar <rdasari415@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "@octokit/rest": "^20.0.2",
+    "@octokit/rest": "^20.1.0",
     "csv-writer": "^1.6.0"
   }
 }
